@@ -60,7 +60,6 @@ Content-Type: application/json
          "angle": "..." 
 }
 ```
-200 при удачной регистрации и 409 при неудаче (уже занятом логине)
 
 
 #Запрос пульса
@@ -85,9 +84,8 @@ Content-Type: application/json
           "state": {"yes","no"}
 }
 ```
-при state == no, pulse==null.
-503 при прерывания соединения в БД.
-//state - состояние тренировки.
+и 503 при прерывания соединения в БД.
+(при state == no: pulse==null)
 
 #Выход из системы
 
@@ -105,8 +103,6 @@ Content-Type: application/json
 ```
 
 Ответ:
-```JSON
-{     
-          200    
-}
+```
+200
 ```
