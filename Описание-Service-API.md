@@ -26,7 +26,15 @@ Content-Type: application/x-www-form-urlencoded
 grant_type=password&username=UserTest&password=Test@123
 ```
 
-Ответ будет иметь следующий вид:
+Запрос:
+```JSON
+{
+	"userName" : "...",
+	"password" : "..."
+}
+```
+
+Ответ:
 
 ```JSON
 {
