@@ -24,17 +24,10 @@ Content-Type: application/json
 #Аутентификация в системе
 
 ```HTTP
-POST http://host:port/rest/token
+POST http://host:port/connect/token
 Content-Type: application/json
 
-```
-
-Запрос:
-```JSON
-{
-	"userName" : "...",
-	"password" : "..."
-}
+grant_type=password&username=....&password=...
 ```
 
 Ответ:
@@ -51,16 +44,10 @@ Content-Type: application/json
 #Запрос фотографии
 
 ```HTTP
-GET http://host:port/rest/face
+GET http://host:port/rest/faces
 Content-Type: application/json
+Authorization : Bearer ["..."]  //token type [token symbols]
 
-```
-Запрос:
-```JSON
-{
-	"id" : "...",
-	"token" : "..."
-}
 ```
 
 Ответ:
@@ -79,16 +66,9 @@ Content-Type: application/json
 ```HTTP
 GET http://host:port/rest/pulse
 Content-Type: application/json
-
+Authorization : Bearer ["..."]  //token type [token symbols]
 ```
 
-Запрос:
-```JSON
-{
-          "id": "...", 
-          "token": "..."
-}
-```
 
 Ответ:
 ```JSON
