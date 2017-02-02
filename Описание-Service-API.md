@@ -1,7 +1,7 @@
 #Регистрация в системе
 
 ```HTTP
-POST http://host:port/connect/registration
+POST http://host:port/rest/registration
 Content-Type: application/json
 
 ```
@@ -24,10 +24,9 @@ Content-Type: application/json
 #Аутентификация в системе
 
 ```HTTP
-POST http://host:port/connect/token
-Content-Type: application/x-www-form-urlencoded
+POST http://host:port/rest/token
+Content-Type: application/json
 
-grant_type=password&username=UserTest&password=Test@123
 ```
 
 Запрос:
@@ -52,7 +51,7 @@ grant_type=password&username=UserTest&password=Test@123
 #Запрос фотографии
 
 ```HTTP
-GET http://host:port/connect/face
+GET http://host:port/rest/face
 Content-Type: application/json
 
 ```
@@ -78,7 +77,7 @@ Content-Type: application/json
 #Запрос пульса
 
 ```HTTP
-GET http://host:port/connect/pulse
+GET http://host:port/rest/pulse
 Content-Type: application/json
 
 ```
@@ -95,29 +94,10 @@ Content-Type: application/json
 ```JSON
 {         
           "pulse": "...", 
-          "state": {"yes","no"}
+          "state": "..."
 }
 
 или 503 при прерывании соединения в БД.
+state принимает значения "yes"/"no" 
 (при state == no: pulse==null)
-```
-
-#Выход из системы
-
-```HTTP
-DELETE http://host:port/connect/logout
-Content-Type: application/json
-
-```
-
-Запрос:
-```JSON
-{ 
-          "token": "..."
-}
-```
-
-Ответ:
-```
-200
 ```
