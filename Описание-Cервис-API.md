@@ -45,7 +45,7 @@ or 409 при неверном логине/пароле
 #Запрос фотографии
 
 ```HTTP
-POST http://host:port/connect/face
+GET http://host:port/connect/face
 Content-Type: application/json
 
 ```
@@ -72,7 +72,7 @@ Content-Type: application/json
 #Запрос пульса
 
 ```HTTP
-POST http://host:port/connect/pulse
+GET http://host:port/connect/pulse
 Content-Type: application/json
 
 ```
@@ -98,7 +98,7 @@ Content-Type: application/json
 #Выход из системы
 
 ```HTTP
-POST http://host:port/connect/logout
+DELETE http://host:port/connect/logout
 Content-Type: application/json
 
 ```
@@ -112,7 +112,7 @@ Content-Type: application/json
 
 Ответ:
 ```JSON
-{         
-          200
+{     
+          200    
 }
 ```
