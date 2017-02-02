@@ -68,7 +68,7 @@ Content-Type: application/json
 {
          "valid": "...",
          "foto": "..." , 
-         "cordinates": [ "x": "...", "y": "..."],
+         "cordinates": { "x": "...", "y": "..."},
          "angle": "..." 
 }
 ```
