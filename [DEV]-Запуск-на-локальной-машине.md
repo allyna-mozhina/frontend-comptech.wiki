@@ -30,6 +30,10 @@ npm install
 Cоздаст каталог node_modules, куда загрузятся все библиотеки
 
 ```
+npm install grunt -g
+```
+
+```
 grunt dev
 ```
 
