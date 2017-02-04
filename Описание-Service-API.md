@@ -1,7 +1,7 @@
 #Регистрация в системе
 
 ```HTTP
-POST http://host:port/rest/registration
+POST http://host:port/connect/register
 Content-Type: application/json
 
 ```
@@ -53,10 +53,20 @@ Authorization : Bearer [...]  //token type [token symbols]
 Ответ:
 ```JSON
 {
-         "valid": "...",
-         "foto": "..." , 
-         "cordinates": { "x": "...", "y": "..."},
-         "angle": "..." 
+    "photo": "...",
+    "recognitionResult": 
+    {
+        "valid": "...",
+        "coordinates": {
+        { 
+            "x": "...", 
+            "y": "..."
+        },
+        {
+            "x": "...", 
+            "y": "..."
+        }
+    }
 }
 ```
 
