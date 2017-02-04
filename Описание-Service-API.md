@@ -57,14 +57,18 @@ Authorization : Bearer [...]  //token type [token symbols]
     "recognitionResult": 
     {
         "valid": "...",
-        "coordinates": {
-        { 
-            "x": "...", 
-            "y": "..."
-        },
+        "coordinates": 
         {
-            "x": "...", 
-            "y": "..."
+            "topLeft": 
+            { 
+                "x": "...", 
+                "y": "..."
+            },
+            "bottomRight": 
+            {
+                "x": "...", 
+                "y": "..."
+            }
         }
     }
 }
