@@ -45,7 +45,7 @@ grant_type=password&username=UserTest&password=Test@123
 
 ```HTTP
 GET http://host:port/rest/faces
-Content-Type: application/json
+Accept: application/json
 Authorization : Bearer [...]  //token type [token symbols]
 
 ```
@@ -79,7 +79,7 @@ Authorization : Bearer [...]  //token type [token symbols]
 
 ```HTTP
 GET http://host:port/rest/pulse
-Content-Type: application/json
+Accept: application/json
 Authorization : Bearer [...]  //token type [token symbols]
 ```
 
