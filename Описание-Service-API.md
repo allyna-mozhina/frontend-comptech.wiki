@@ -53,7 +53,20 @@ Authorization : Bearer [...]  //token type [token symbols]
 Ответ:
 ```JSON
 {
-    "photo": "...",
+    "photo": "..."
+}
+```
+
+```HTTP
+GET http://host:port/rest/photo/result
+Accept: application/json
+Authorization : Bearer [...]  //token type [token symbols]
+
+```
+
+Ответ:
+```JSON
+{
     "recognitionResult": 
     {
         "valid": "...",
@@ -73,7 +86,6 @@ Authorization : Bearer [...]  //token type [token symbols]
     }
 }
 ```
-
 
 #Запрос пульса
 
