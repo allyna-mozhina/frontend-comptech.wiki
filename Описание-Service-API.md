@@ -53,8 +53,27 @@ Authorization : Bearer [...]  //token type [token symbols]
 Ответ:
 ```JSON
 {
-    "photo": "..."
+    "photo": "...",
+    "recognitionResult": 
+    {
+        "valid": "...",
+        "coordinates": 
+        {
+            "topLeft": 
+            { 
+                "x": "...", 
+                "y": "..."
+            },
+            "bottomRight": 
+            {
+                "x": "...", 
+                "y": "..."
+            }
+        }
+    }
 }
+
+Если recognitionResult: null, то ведется опрос по запросу ниже
 ```
 
 ```HTTP
