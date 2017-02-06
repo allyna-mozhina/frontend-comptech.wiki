@@ -76,6 +76,8 @@ Authorization : Bearer [...]  //token type [token symbols]
 Если recognitionResult: null, то ведется опрос по запросу ниже
 ```
 
+#Запрос результата распознавания
+
 ```HTTP
 GET http://host:port/rest/photo/result
 Accept: application/json
