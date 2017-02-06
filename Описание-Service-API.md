@@ -44,7 +44,7 @@ grant_type=password&username=UserTest&password=Test@123
 #Запрос фотографии
 
 ```HTTP
-GET http://host:port/rest/faces
+GET http://host:port/rest/photo
 Accept: application/json
 Authorization : Bearer [...]  //token type [token symbols]
 
